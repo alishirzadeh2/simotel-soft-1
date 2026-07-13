@@ -1,0 +1,6 @@
+{
+  "name": "Simotel Softphone & CRM",
+  "description": "A beautiful, lightweight Windows-style WebRTC Softphone and CRM client optimized for Simotel. Can be installed directly on Windows as a PWA, featuring a dialer with DTMF audio feedback, call history, contacts, and a built-in proxy for Simotel click-to-call APIs.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
